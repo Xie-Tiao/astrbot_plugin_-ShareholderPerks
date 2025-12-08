@@ -70,9 +70,9 @@ aiocqhttp:GroupMessage:QQ群号
 ## 项目结构说明
 
 - `main.py`：插件主程序，包含公告获取、推送、命令注册、定时任务等核心逻辑。
-- `metadata.yaml`：插件元数据配置文件（需自行创建）。
-- `_conf_schema.json`：插件配置项的 JSON Schema（需自行创建）。
-- `LICENSE`：开源许可证文件（建议添加）。
+- `metadata.yaml`：插件元数据配置文件。
+- `_conf_schema.json`：插件配置项的 JSON Schema。
+- `LICENSE`：开源许可证文件。
 - `README.md`：项目说明文档。
 
 ## 许可证说明
